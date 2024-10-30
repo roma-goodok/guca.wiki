@@ -12,3 +12,7 @@ https://openreview.net/pdf?id=7PNJzAxkij
 
 * An unofficial reproduction of Growing Neural Cellular Automata using PyTorch:  
 Mordvintsev, et al., "Growing Neural Cellular Automata", Distill, 2020.
+
+## 3D. 
+
+https://github.com/Aadityaza/3d-Growing-neural-cellular-automata
