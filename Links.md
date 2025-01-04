@@ -33,3 +33,15 @@ https://github.com/Aadityaza/3d-Growing-neural-cellular-automata
 
 ## Other 
 Somthing about Graph Cellular Automata implemented on TypeScript https://github.com/lacker/gracer/tree/master/src
+
+
+## Evolution algorithms frameworks
+
+https://github.com/DEAP/deap.  
+
+https://github.com/google/evojax. 
+
+https://github.com/RobertTLange/evosax
+
+
+
